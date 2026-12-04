@@ -66,7 +66,7 @@ const verifyApi = async (req, res, next) => {
 
 // ROOT
 app.get('/', verifyApi, (req, res) => {
-  res.send('Hello everyone');
+  res.send('Hello everyone.');
 });
 
 // GET ALL EVENTS
