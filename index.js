@@ -30,7 +30,7 @@ const joinCollections = db.collection('join');
 
 // JWT VERIFY MIDDLEWARE
 const JWKS = createRemoteJWKSet(
-  new URL(`process.env.CLIENT_URL/api/auth/jwks`),
+  new URL(`${process.env.CLIENT_URL}/api/auth/jwks`),
 );
 
 const verifyApi = async (req, res, next) => {
